@@ -2,12 +2,13 @@
 
 Four free interface skins from [Three Spires](https://threespires.app/trinity), made to match the four themes of the **Trinity** widget for the CORSAIR XENEON EDGE. You don't need the widget to use them.
 
-| Skin | Look |
+| Gilded: bronze and gold | Stonework: blue slate and pewter |
 |---|---|
-| Obsidian | graphite and steel |
-| Stonework | blue slate and pewter |
-| Gilded | bronze and gold |
-| Wayfarer | olive and brass |
+| ![Gilded skin: pet, player and inventory windows in bronze and gold](images/skin-gilded.webp) | ![Stonework skin: pet, player and inventory windows in blue slate and pewter](images/skin-stonework.webp) |
+| **Wayfarer: olive and brass** | **Obsidian: graphite and steel** |
+| ![Wayfarer skin: pet, player and inventory windows in olive and brass](images/skin-wayfarer.webp) | ![Obsidian skin: pet, player and inventory windows in graphite and steel](images/skin-obsidian.webp) |
+
+In game in The Ruins of Sebilis. Character name changed.
 
 ## Download
 
