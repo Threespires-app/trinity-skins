@@ -17,18 +17,9 @@ Four free interface skins from [Three Spires](https://threespires.app/trinity), 
 
 1. Extract the whole ZIP: right-click it and choose **Extract All**.
 2. Double-click **Install-Trinity-Skins.cmd**. It finds your EverQuest Legends folder (or asks for it) and copies the four skins into its `uifiles` folder. If Windows says it protected your PC, choose **More info**, then **Run anyway**.
-3. In the game, type one of these in chat:
+3. In the game, open **Options**, go to the **Interface** tab and use **Load UI Skin** to pick `trinity_obsidian`, `trinity_stonework`, `trinity_gilded` or `trinity_wayfarer`.
 
-   ```
-   /loadskin trinity_obsidian 1
-   /loadskin trinity_stonework 1
-   /loadskin trinity_gilded 1
-   /loadskin trinity_wayfarer 1
-   ```
-
-   The `1` at the end keeps your window positions.
-
-**By hand:** copy the four `trinity_` folders from the ZIP's `uifiles` folder into the `uifiles` folder inside your EverQuest Legends folder (for example `C:\Program Files (x86)\EQ Legends\uifiles`).
+**By hand:** copy the four `trinity_` folders from the ZIP's `uifiles` folder into the `uifiles` folder inside your EverQuest Legends folder (for example `C:\Program Files (x86)\EQ Legends\uifiles`), then load one as in step 3.
 
 ## Window layouts
 
@@ -38,7 +29,7 @@ Several windows (player, buffs, pet, inventory and more) come in more than one l
 
 - Each skin contains only the files it changes. Everything else comes from the game's own default skin, so stock interface fixes in game patches still reach you.
 - **Updating:** run the new version's installer; it replaces the old files.
-- **Removing:** type `/loadskin default_modern 1`, then delete the four `trinity_` folders from `uifiles`.
+- **Removing:** load `default_modern` under **Options**, **Interface**, **Load UI Skin**, then delete the four `trinity_` folders from `uifiles`.
 
 ---
 
