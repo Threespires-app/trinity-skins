@@ -8,7 +8,7 @@ Four free interface skins from [Three Spires](https://threespires.app/trinity), 
 | **Wayfarer: olive and brass** | **Obsidian: graphite and steel** |
 | ![Wayfarer skin: pet, player and inventory windows in olive and brass](images/skin-wayfarer.webp) | ![Obsidian skin: pet, player and inventory windows in graphite and steel](images/skin-obsidian.webp) |
 
-In game in The Ruins of Sebilis. Character name changed.
+In game in The Ruins of Sebilis.
 
 ## Download
 
